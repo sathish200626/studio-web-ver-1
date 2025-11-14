@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRNS Group of Studio - Capturing Your Moments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand"><span class="brand-drns">DRNS</span> <span class="brand-rest">Group of Studio</span></div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#albums" class="nav-link">Albums</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Capturing Life's Beautiful Moments</h1>
+            <p class="hero-subtitle">Professional Photography Services</p>
+            <a href="#contact" class="btn btn-primary">Book a Session</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <h2 class="section-title">Our Portfolio</h2>
+            <p class="section-subtitle">A glimpse of our recent work</p>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-image="1">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=600&fit=crop" alt="Portrait Photography">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="2">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&h=600&fit=crop" alt="Wedding Photography">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="3">
+                    <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800&h=600&fit=crop" alt="Event Photography">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="4">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop" alt="Family Photography">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="5">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&h=600&fit=crop" alt="Product Photography">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">View</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="6">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=600&fit=crop" alt="Fashion Photography">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">View</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Albums Section -->
+    <section id="albums" class="albums section">
+        <div class="container">
+            <h2 class="section-title">Upload Albums</h2>
+            <p class="section-subtitle">Create and manage your photo albums</p>
+            <div class="albums-content">
+                <div class="upload-section">
+                    <div class="upload-card">
+                        <div class="upload-icon">📁</div>
+                        <h3>Create New Album</h3>
+                        <form class="album-form" id="albumForm">
+                            <div class="form-group">
+                                <label for="albumName">Album Name *</label>
+                                <input type="text" id="albumName" name="albumName" placeholder="Enter album name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="albumDescription">Description</label>
+                                <textarea id="albumDescription" name="albumDescription" rows="3" placeholder="Add a description (optional)"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="albumPhotos">Upload Photos *</label>
+                                <div class="file-upload-area" id="fileUploadArea">
+                                    <input type="file" id="albumPhotos" name="albumPhotos" multiple accept="image/*" required>
+                                    <div class="file-upload-text">
+                                        <span class="upload-icon-large">📷</span>
+                                        <p>Click to select photos or drag and drop</p>
+                                        <span class="file-info">Multiple files allowed</span>
+                                    </div>
+                                </div>
+                                <div class="file-preview" id="filePreview"></div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Create Album</button>
+                            <div class="form-message" id="albumFormMessage"></div>
+                        </form>
+                    </div>
+                </div>
+                <div class="albums-list" id="albumsList">
+                    <h3>Your Albums</h3>
+                    <div class="albums-grid" id="albumsGrid">
+                        <p class="no-albums">No albums yet. Create your first album above!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Professional photography for every occasion</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Portrait Photography</h3>
+                    <p>Professional headshots and personal portraits that capture your unique personality and style.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3>Wedding Photography</h3>
+                    <p>Capture your special day with beautiful, timeless wedding photography that tells your love story.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Event Photography</h3>
+                    <p>Corporate events, parties, and celebrations documented with professional expertise.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Family Photography</h3>
+                    <p>Create lasting memories with family photo sessions that capture genuine moments and connections.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛍️</div>
+                    <h3>Product Photography</h3>
+                    <p>High-quality product images that showcase your items in the best light for marketing and e-commerce.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Fashion Photography</h3>
+                    <p>Stylish fashion shoots that bring your creative vision to life with professional lighting and composition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Us</h2>
+                    <p>Welcome to our photo studio, where we transform moments into lasting memories. With years of experience in professional photography, we specialize in capturing the essence of every occasion.</p>
+                    <p>Our team of skilled photographers is dedicated to providing exceptional service and delivering stunning images that exceed expectations. We believe that every photo tells a story, and we're here to help tell yours.</p>
+                    <p>Whether it's a wedding, corporate event, family gathering, or a personal portrait session, we approach each project with creativity, professionalism, and attention to detail.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">Photos Delivered</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&h=800&fit=crop" alt="Photographer at work">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Book a Session</h2>
+            <p class="section-subtitle">Get in touch with us to discuss your photography needs</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Sekkadu Main Road, Sekkadu<br>Avadi, Chennai - 600071</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>9940339464<br>9150192904</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>group.of.drns@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Type *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="portrait">Portrait Photography</option>
+                            <option value="wedding">Wedding Photography</option>
+                            <option value="event">Event Photography</option>
+                            <option value="family">Family Photography</option>
+                            <option value="product">Product Photography</option>
+                            <option value="fashion">Fashion Photography</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><span class="brand-drns">DRNS</span> <span class="brand-rest">Group of Studio</span></h3>
+                    <p>Capturing life's beautiful moments with professional photography services.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#albums">Albums</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span class="brand-drns">DRNS</span> <span class="brand-rest">Group of Studio</span>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div class="modal" id="imageModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div class="modal-caption" id="modalCaption"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
